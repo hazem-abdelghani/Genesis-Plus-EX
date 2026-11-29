@@ -1157,8 +1157,8 @@ END
  ****************************************************************************/
 
 VS_VERSION_INFO VERSIONINFO
-FILEVERSION     3,3,0,0
-PRODUCTVERSION  3,3,0,0
+FILEVERSION     3,3,1,0
+PRODUCTVERSION  3,3,1,0
 FILEOS          VOS_NT_WINDOWS32
 FILETYPE        VFT_APP
 BEGIN
@@ -1167,11 +1167,11 @@ BEGIN
     BLOCK "040904E4"
     BEGIN
       VALUE "FileDescription", "Genesis Plus EX"
-      VALUE "FileVersion",     "3.3.0"
+      VALUE "FileVersion",     "3.3.1"
       VALUE "InternalName",    "Genesis Plus EX"
       VALUE "OriginalFilename","Genesis Plus EX.exe"
       VALUE "ProductName",     "Genesis Plus EX"
-      VALUE "ProductVersion",  "3.3.0"
+      VALUE "ProductVersion",  "3.3.1"
       VALUE "LegalCopyright",  "Copyright (C) 2026 Hazem Abdelghani"
     END
   END

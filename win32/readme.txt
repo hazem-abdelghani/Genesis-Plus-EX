@@ -1,4 +1,4 @@
-Genesis Plus EX v3.3.0
+Genesis Plus EX v3.3.1
 ===================
 
 Genesis Plus EX is a Windows emulator based on Genesis Plus GX (32X games run in PicoDrive).

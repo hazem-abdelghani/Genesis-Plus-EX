@@ -14,7 +14,7 @@
 #define APP_NAME    "Genesis Plus EX"
 #define APP_NAME_W  L"Genesis Plus EX"
 #define APP_CLASS   "GenesisPlusEXWindow"
-#define APP_VERSION "3.3.0"
+#define APP_VERSION "3.3.1"
 #ifdef _WIN64
 #define APP_BITS    "64-bit"
 #else

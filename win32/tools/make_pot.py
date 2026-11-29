@@ -146,6 +146,15 @@ def main():
                 seen[s] = "%s:%d" % (f, ln); order.append(s)
     for where, s in rc_strings():
         if s not in seen: seen[s] = where; order.append(s)
+    # the names of the game genres: they come from genres.bin (not from a string in the source), and the genre cells and the filter list show them translated
+    try:
+        import zlib, struct
+        gd = open("genres.bin", "rb").read()
+        gtext = zlib.decompress(gd[4:]).decode("utf-8", "replace")
+        for g in gtext.split("\n", 1)[0].split("|"):
+            if g and g not in seen: seen[g] = "genres.bin:1"; order.append(g)
+    except Exception:
+        pass
     os.makedirs("Languages", exist_ok=True)
     with open("Languages/Template.pot", "w", encoding="utf-8", newline="\n") as o:
         o.write('# Genesis Plus EX: the text of the program.\n# Copy this file to <Language>.po (the name is what the Options > Language menu shows),\n'

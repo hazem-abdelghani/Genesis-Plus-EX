@@ -1352,8 +1352,22 @@ LRESULT WINAPI i18n_SendMessageA(HWND wnd, UINT msg, WPARAM wp, LPARAM lp)
 
       if (src && (msg == LVM_SETITEMTEXTA || (src->mask & LVIF_TEXT)) && real_ptr(src->pszText))
       {
+        const char *t = tr(src->pszText);
+        WCHAR w[700];
+
+        /* The translation is UTF-8 and is only known here, after the check above for a source text that has such characters: a word like "Action"
+           becomes Chinese now, and the list would read its bytes with the code page of the process (Chinese Windows: GBK) and show other characters.
+           So it goes in through the Unicode message, as the column titles and the tab titles do. */
+        if (is_class(wnd, "SysListView32") && has_high(t, -1) && u8_wide(t, w, 700) > 0)
+        {
+          LVITEMW lw;
+
+          memcpy(&lw, src, sizeof(lw));                      /* (the same layout as LVITEMA: only the text pointer differs) */
+          lw.pszText = w;
+          return SendMessageW(wnd, msg == LVM_INSERTITEMA ? LVM_INSERTITEMW : msg == LVM_SETITEMA ? LVM_SETITEMW : LVM_SETITEMTEXTW, wp, (LPARAM)&lw);
+        }
         li = *src;
-        li.pszText = (LPSTR)tr(src->pszText);
+        li.pszText = (LPSTR)t;
         return SendMessageA(wnd, msg, wp, (LPARAM)&li);
       }
       break;

@@ -1687,295 +1687,295 @@ msgstr ""
 msgid "%s: breakpoint at $%X"
 msgstr ""
 
-#: dbgcpu.c:872
+#: dbgcpu.c:878
 msgid "Continue"
 msgstr ""
 
-#: dbgcpu.c:872
+#: dbgcpu.c:878
 msgid "Break"
 msgstr ""
 
-#: dbgcpu.c:872
+#: dbgcpu.c:878
 msgid "Step Into"
 msgstr ""
 
-#: dbgcpu.c:872
+#: dbgcpu.c:878
 msgid "Step Over"
 msgstr ""
 
-#: dbgcpu.c:872
+#: dbgcpu.c:878
 msgid "Step Out"
 msgstr ""
 
-#: dbgcpu.c:872
+#: dbgcpu.c:878
 msgid "Run to Cursor"
 msgstr ""
 
-#: dbgcpu.c:987
+#: dbgcpu.c:993
 msgid "Disassembly"
 msgstr ""
 
-#: dbgcpu.c:1029
+#: dbgcpu.c:1035
 msgid "Registers"
 msgstr ""
 
-#: dbgcpu.c:1046
+#: dbgcpu.c:1052
 msgid "PC %08X   SR %04X %c%c%c%c%c"
 msgstr ""
 
-#: dbgcpu.c:1057
+#: dbgcpu.c:1063
 msgid "PC  %08X   PR  %08X"
 msgstr ""
 
-#: dbgcpu.c:1060
+#: dbgcpu.c:1066
 msgid "SR  %04X       GBR %08X"
 msgstr ""
 
-#: dbgcpu.c:1063
+#: dbgcpu.c:1069
 msgid "VBR %08X   MAC %08X:%08X"
 msgstr ""
 
-#: dbgcpu.c:1086
+#: dbgcpu.c:1092
 msgid "Calls (most recent first)"
 msgstr ""
 
-#: dbgcpu.c:1092
+#: dbgcpu.c:1098
 msgid "return to %08X"
 msgstr ""
 
-#: dbgcpu.c:1092
+#: dbgcpu.c:1098
 msgid "return to %06X"
 msgstr ""
 
-#: dbgcpu.c:1100
+#: dbgcpu.c:1106
 msgid "Breakpoints (double-click a line of the code to set one)"
 msgstr ""
 
-#: dbgcpu.c:1106
+#: dbgcpu.c:1112
 msgid "MSH "
 msgstr ""
 
-#: dbgcpu.c:1106
+#: dbgcpu.c:1112
 msgid "SSH "
 msgstr ""
 
-#: dbgcpu.c:1107
+#: dbgcpu.c:1113
 msgid "VRAM "
 msgstr ""
 
-#: dbgcpu.c:1107
+#: dbgcpu.c:1113
 msgid "CRAM "
 msgstr ""
 
-#: dbgcpu.c:1107
+#: dbgcpu.c:1113
 msgid "VSRAM "
 msgstr ""
 
-#: dbgcpu.c:1198
+#: dbgcpu.c:1204
 msgid "Type the address in hex"
 msgstr ""
 
-#: dbgcpu.c:1217
+#: dbgcpu.c:1223
 msgid "Tick Read or Write"
 msgstr ""
 
-#: dbgcpu.c:1217
+#: dbgcpu.c:1223
 msgid "Tick what should stop the game: Execute, Read or Write"
 msgstr ""
 
-#: dbgcpu.c:1268
+#: dbgcpu.c:1274
 msgid "That is the most breakpoints"
 msgstr ""
 
-#: dbgcpu.c:1285
+#: dbgcpu.c:1291
 msgid "New Breakpoint"
 msgstr ""
 
-#: dbgcpu.c:1287
+#: dbgcpu.c:1293
 msgid "Address (hex):"
 msgstr ""
 
-#: dbgcpu.c:1290
+#: dbgcpu.c:1296
 msgid "To (a range, hex):"
 msgstr ""
 
-#: dbgcpu.c:1294
+#: dbgcpu.c:1300
 msgid "Processor:"
 msgstr ""
 
-#: dbgcpu.c:1305
+#: dbgcpu.c:1311
 msgid "68000 (the game's memory)"
 msgstr ""
 
-#: dbgcpu.c:1306
+#: dbgcpu.c:1312
 msgid "Z80 memory"
 msgstr ""
 
-#: dbgcpu.c:1307
+#: dbgcpu.c:1313
 msgid "VDP: VRAM"
 msgstr ""
 
-#: dbgcpu.c:1308
+#: dbgcpu.c:1314
 msgid "VDP: CRAM (colors)"
 msgstr ""
 
-#: dbgcpu.c:1309
+#: dbgcpu.c:1315
 msgid "VDP: VSRAM (scroll)"
 msgstr ""
 
-#: dbgcpu.c:1311
+#: dbgcpu.c:1317
 msgid "Execute"
 msgstr ""
 
-#: dbgcpu.c:1325
+#: dbgcpu.c:1331
 msgid "The address, in hex. For an instruction, the address of its first byte."
 msgstr ""
 
-#: dbgcpu.c:1326
+#: dbgcpu.c:1332
 msgid "The end of a range, in hex (leave empty for one address)."
 msgstr ""
 
-#: dbgcpu.c:1327
+#: dbgcpu.c:1333
 msgid "Stop the game when the processor reaches the instruction."
 msgstr ""
 
-#: dbgcpu.c:1328
+#: dbgcpu.c:1334
 msgid "Stop the game when it reads from the address (for the 68000, a DMA that reads there stops it too)."
 msgstr ""
 
-#: dbgcpu.c:1329
+#: dbgcpu.c:1335
 msgid "Stop the game when it writes to the address (a DMA from the 68000's memory into the VRAM, CRAM or VSRAM counts)."
 msgstr ""
 
-#: dbgcpu.c:1330
+#: dbgcpu.c:1336
 msgid "Which processor the breakpoint is for."
 msgstr ""
 
-#: dbgcpu.c:1331
+#: dbgcpu.c:1337
 msgid "What to watch: the game's memory (68000), the Z80's memory, or a memory of the VDP (a DMA from the 68000's memory into it stops the game too). Only Read and Write exist for the Z80 and the VDP."
 msgstr ""
 
-#: dbgcpu.c:1332
+#: dbgcpu.c:1338
 msgid "Add the breakpoint."
 msgstr ""
 
-#: dbgcpu.c:1333
+#: dbgcpu.c:1339
 msgid "Close without adding anything."
 msgstr ""
 
-#: dbgcpu.c:1379
+#: dbgcpu.c:1385
 msgid "Go"
 msgstr ""
 
-#: dbgcpu.c:1379
+#: dbgcpu.c:1385
 msgid "Add..."
 msgstr ""
 
-#: dbgcpu.c:1379
+#: dbgcpu.c:1385
 msgid "Remove"
 msgstr ""
 
-#: dbgcpu.c:1379
+#: dbgcpu.c:1385
 msgid "Enable / Disable"
 msgstr ""
 
-#: dbgcpu.c:1402
+#: dbgcpu.c:1408
 msgid "Let the game go on (F5)."
 msgstr ""
 
-#: dbgcpu.c:1403
+#: dbgcpu.c:1409
 msgid "Stop the game at the next instruction."
 msgstr ""
 
-#: dbgcpu.c:1404
+#: dbgcpu.c:1410
 msgid "Run one instruction; go into a call (F7)."
 msgstr ""
 
-#: dbgcpu.c:1405
+#: dbgcpu.c:1411
 msgid "Run one instruction; a call is run as a whole (F8)."
 msgstr ""
 
-#: dbgcpu.c:1406
+#: dbgcpu.c:1412
 msgid "Run until the current call returns."
 msgstr ""
 
-#: dbgcpu.c:1407
+#: dbgcpu.c:1413
 msgid "Run until the line picked in the code is reached (F4)."
 msgstr ""
 
-#: dbgcpu.c:1408
+#: dbgcpu.c:1414
 msgid "An address in hex to show the code of. Press Enter to go."
 msgstr ""
 
-#: dbgcpu.c:1409
+#: dbgcpu.c:1415
 msgid "Show the code at the address typed."
 msgstr ""
 
-#: dbgcpu.c:1410
+#: dbgcpu.c:1416
 msgid "Make a breakpoint: an address or a range, and what stops the game there."
 msgstr ""
 
-#: dbgcpu.c:1411
+#: dbgcpu.c:1417
 msgid "Remove the breakpoint picked in the list (Delete)."
 msgstr ""
 
-#: dbgcpu.c:1412
+#: dbgcpu.c:1418
 msgid "Turn the picked breakpoint off or on without removing it."
 msgstr ""
 
-#: dbgcpu.c:1413
+#: dbgcpu.c:1419
 msgid "Which processor's code, registers and calls are shown (a 32X game has three)."
 msgstr ""
 
-#: dbgcpu.c:1531
+#: dbgcpu.c:1537
 msgid "Stopping at the next instruction..."
 msgstr ""
 
-#: dbgcpu.c:1576
+#: dbgcpu.c:1582
 msgid "Let the game go on first (Continue)"
 msgstr ""
 
-#: dbgcpu.c:1614
+#: dbgcpu.c:1620
 msgid "This 32X library cannot be debugged: use the Plugins from the newest zip (a library built with the SH-2 recompiler, PICODRC=1, cannot be debugged either)"
 msgstr ""
 
-#: dbgcpu.c:1624
+#: dbgcpu.c:1630
 msgid "The CPU Debugger is for games with a 68000 processor"
 msgstr ""
 
-#: dbgcpu.c:1629
+#: dbgcpu.c:1635
 msgid "The CPU Debugger is not available during netplay"
 msgstr ""
 
-#: dbgcpu.c:1652
+#: dbgcpu.c:1658
 msgid "CPU Debugger"
 msgstr ""
 
-#: debugger.c:21
+#: debugger.c:22
 msgid "GPEXDebugger"
 msgstr ""
 
-#: debugger.c:43
+#: debugger.c:45
 msgid "Memory"
 msgstr ""
 
-#: debugger.c:43
+#: debugger.c:45
 msgid "Sound"
 msgstr ""
 
-#: debugger.c:43
+#: debugger.c:45
 msgid "RAM Search"
 msgstr ""
 
-#: debugger.c:43
+#: debugger.c:45
 msgid "RAM Watch"
 msgstr ""
 
-#: debugger.c:217
+#: debugger.c:219
 msgid "View"
 msgstr ""
 
-#: debugger.c:354
+#: debugger.c:363
 msgid "Debugger"
 msgstr ""
 
@@ -11459,79 +11459,79 @@ msgstr ""
 msgid "Restore Tab Defaults"
 msgstr ""
 
-#: settings.c:1808
+#: settings.c:1813
 msgid "SETTINGS WINDOW"
 msgstr ""
 
-#: settings.c:1809
+#: settings.c:1814
 msgid "  Where it is:"
 msgstr ""
 
-#: settings.c:1810
+#: settings.c:1815
 msgid "   Options > Settings... or the Settings button on the toolbar: the options of the menus, and some more, on tabs. Hover over an option for the same description. Changes show at once while the window is open, so you can see their effect; OK keeps them and Cancel (also the X and Esc) puts every setting back as it was. Alt and the underlined letter of a tab (shown once Alt is pressed) opens it. Restore Defaults (bottom left) puts the settings of this tab, or of all tabs, back to their defaults, keeping your controls, game folders and cheats."
 msgstr ""
 
-#: settings.c:1817
+#: settings.c:1822
 msgid " tab:"
 msgstr ""
 
-#: settings.c:1852
+#: settings.c:1857
 msgid " Choices: "
 msgstr ""
 
-#: settings.c:2040
+#: settings.c:2045
 msgid "Choose This Tab or All Tabs to put those settings back to their defaults. Controls, game folders and cheats are kept."
 msgstr ""
 
-#: settings.c:2377
+#: settings.c:2382
 msgid "Type a path or press ... to choose a folder. .\\Name (or an empty box) is the folder beside the program. Files in the old place are not moved. The languages use the new place after a restart. Images holds the Bezels, Covers and Pico-Storyware folders."
 msgstr ""
 
-#: settings.c:2404
+#: settings.c:2409
 msgid "The optional BIOS and add-on ROMs (Sega CD, Master System, Game Gear and others) are looked for here."
 msgstr ""
 
-#: settings.c:2405
+#: settings.c:2410
 msgid "Cheat lists (.cht), one folder per console."
 msgstr ""
 
-#: settings.c:2406
+#: settings.c:2411
 msgid "Pictures: Covers (cover art, one folder per console), Bezels and the Pico Storyware pages."
 msgstr ""
 
-#: settings.c:2407
+#: settings.c:2412
 msgid "Translations (Name.po files). The language list uses the new place after a restart."
 msgstr ""
 
-#: settings.c:2408
+#: settings.c:2413
 msgid "Controller profiles saved from the Controls window."
 msgstr ""
 
-#: settings.c:2409
+#: settings.c:2414
 msgid "Video, Audio, GIF, VGM and Input recordings (a folder for each kind, and in it a folder per console)."
 msgstr ""
 
-#: settings.c:2410
+#: settings.c:2415
 msgid "Battery saves (.srm) and the Mega CD backup RAM (.brm)."
 msgstr ""
 
-#: settings.c:2411
+#: settings.c:2416
 msgid "PNG screenshots, one folder per console."
 msgstr ""
 
-#: settings.c:2412
+#: settings.c:2417
 msgid "Shader presets you can pick."
 msgstr ""
 
-#: settings.c:2413
+#: settings.c:2418
 msgid "Save states."
 msgstr ""
 
-#: settings.c:2416
+#: settings.c:2421
 msgid "Type a path or press ... to choose a folder. Empty, or the name shown by default, is the folder beside the program. Files in the old place are not moved."
 msgstr ""
 
-#: settings.c:2460
+#: settings.c:2465
 msgid "Choose a folder"
 msgstr ""
 
@@ -11599,135 +11599,135 @@ msgstr ""
 msgid "Storyware"
 msgstr ""
 
-#: theme.c:711
+#: theme.c:734
 msgid "Segoe UI Variable Text"
 msgstr ""
 
-#: theme.c:745
+#: theme.c:768
 msgid "Segoe MDL2 Assets"
 msgstr ""
 
-#: theme.c:746
+#: theme.c:769
 msgid "Segoe Fluent Icons"
 msgstr ""
 
-#: theme.c:3062
+#: theme.c:3085
 msgid "Slot &0"
 msgstr ""
 
-#: theme.c:3621
+#: theme.c:3644
 msgid "Recent Files"
 msgstr ""
 
-#: theme.c:3621
+#: theme.c:3644
 msgid "Select State Slot"
 msgstr ""
 
-#: theme.c:3622
+#: theme.c:3645
 msgid "Load State from Slot"
 msgstr ""
 
-#: theme.c:3622
+#: theme.c:3645
 msgid "Save State to Slot"
 msgstr ""
 
-#: theme.c:3622
+#: theme.c:3645
 msgid "Load Backup State"
 msgstr ""
 
-#: theme.c:3623
+#: theme.c:3646
 msgid "Rewind"
 msgstr ""
 
-#: theme.c:3623
+#: theme.c:3646
 msgid "Game Speed"
 msgstr ""
 
-#: theme.c:3623
+#: theme.c:3646
 msgid "Run-Ahead"
 msgstr ""
 
-#: theme.c:3624
+#: theme.c:3647
 msgid "View Mode"
 msgstr ""
 
-#: theme.c:3624
+#: theme.c:3647
 msgid "Theme"
 msgstr ""
 
-#: theme.c:3624
+#: theme.c:3647
 msgid "Style"
 msgstr ""
 
-#: theme.c:3624
+#: theme.c:3647
 msgid "Toolbars"
 msgstr ""
 
-#: theme.c:3624
+#: theme.c:3647
 msgid "Game List"
 msgstr ""
 
-#: theme.c:3625
+#: theme.c:3648
 msgid "List Spacing"
 msgstr ""
 
-#: theme.c:3625
+#: theme.c:3648
 msgid "List Columns"
 msgstr ""
 
-#: theme.c:3626
+#: theme.c:3649
 msgid "Window Size"
 msgstr ""
 
-#: theme.c:3626
+#: theme.c:3649
 msgid "Render Filter"
 msgstr ""
 
-#: theme.c:3626
+#: theme.c:3649
 msgid "Scaling Filter"
 msgstr ""
 
-#: theme.c:3627
+#: theme.c:3650
 msgid "NTSC Filter"
 msgstr ""
 
-#: theme.c:3627
+#: theme.c:3650
 msgid "Aspect Ratio"
 msgstr ""
 
-#: theme.c:3627
+#: theme.c:3650
 msgid "Rotation"
 msgstr ""
 
-#: theme.c:3627
+#: theme.c:3650
 msgid "Run Mega CD BIOS"
 msgstr ""
 
-#: theme.c:3627
+#: theme.c:3650
 msgid "Open Disc from Drive"
 msgstr ""
 
-#: theme.c:3628
+#: theme.c:3651
 msgid "Borders"
 msgstr ""
 
-#: theme.c:3628
+#: theme.c:3651
 msgid "Frameskip"
 msgstr ""
 
-#: theme.c:3628
+#: theme.c:3651
 msgid "Renderer"
 msgstr ""
 
-#: theme.c:3629
+#: theme.c:3652
 msgid "Console Model"
 msgstr ""
 
-#: theme.c:3629
+#: theme.c:3652
 msgid "Tone and Effects"
 msgstr ""
 
-#: theme.c:3631
+#: theme.c:3654
 msgid "Record"
 msgstr ""
 
@@ -12933,5 +12933,97 @@ msgstr ""
 
 #: gpex.rc:1287
 msgid "Add Cheat"
+msgstr ""
+
+#: genres.bin:1
+msgid "Platform"
+msgstr ""
+
+#: genres.bin:1
+msgid "Compilation"
+msgstr ""
+
+#: genres.bin:1
+msgid "Board"
+msgstr ""
+
+#: genres.bin:1
+msgid "Music / Dancing"
+msgstr ""
+
+#: genres.bin:1
+msgid "Sports"
+msgstr ""
+
+#: genres.bin:1
+msgid "Simulation"
+msgstr ""
+
+#: genres.bin:1
+msgid "Adventure"
+msgstr ""
+
+#: genres.bin:1
+msgid "Strategy"
+msgstr ""
+
+#: genres.bin:1
+msgid "Shoot'em Up"
+msgstr ""
+
+#: genres.bin:1
+msgid "Shooter"
+msgstr ""
+
+#: genres.bin:1
+msgid "Beat'em Up"
+msgstr ""
+
+#: genres.bin:1
+msgid "Various"
+msgstr ""
+
+#: genres.bin:1
+msgid "Racing"
+msgstr ""
+
+#: genres.bin:1
+msgid "Fighting"
+msgstr ""
+
+#: genres.bin:1
+msgid "Role-playing (RPG)"
+msgstr ""
+
+#: genres.bin:1
+msgid "Hunting and Fishing"
+msgstr ""
+
+#: genres.bin:1
+msgid "Puzzle"
+msgstr ""
+
+#: genres.bin:1
+msgid "Gambling"
+msgstr ""
+
+#: genres.bin:1
+msgid "Pinball"
+msgstr ""
+
+#: genres.bin:1
+msgid "Casual Game"
+msgstr ""
+
+#: genres.bin:1
+msgid "Lightgun Shooter"
+msgstr ""
+
+#: genres.bin:1
+msgid "Quiz"
+msgstr ""
+
+#: genres.bin:1
+msgid "Sports with Animals"
 msgstr ""
 
